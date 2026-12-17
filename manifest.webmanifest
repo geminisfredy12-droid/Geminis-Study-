@@ -1,0 +1,11 @@
+{
+  "name": "GEMINIS STUDY AI",
+  "short_name": "GEMINIS STUDY",
+  "description": "Ton espace personnel pour apprendre et réviser.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f6f8fc",
+  "theme_color": "#101b3d",
+  "orientation": "portrait",
+  "icons": []
+}

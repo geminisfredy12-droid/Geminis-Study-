@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b3d">
+  <meta name="description" content="GEMINIS STUDY AI - Apprendre, comprendre, réussir.">
+  <title>GEMINIS STUDY AI</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#"><span class="brand-mark">G</span><span>GEMINIS <b>STUDY AI</b><small>APPRENDRE • COMPRENDRE</small></span></a>
+      <div class="menu-label">ESPACE ÉTUDIANT</div>
+      <button class="nav-item active" data-view="home">⌂ <span>Tableau de bord</span></button>
+      <button class="nav-item" data-view="courses">▤ <span>Mes cours</span></button>
+      <button class="nav-item" data-view="summary">✧ <span>Résumés IA</span></button>
+      <button class="nav-item" data-view="quiz">☷ <span>Quiz & examens</span></button>
+      <button class="nav-item" data-view="cards">▧ <span>Flashcards</span></button>
+      <button class="nav-item" data-view="assistant">◉ <span>Assistant IA</span></button>
+      <div class="sidebar-bottom"><div class="free-pill">✦ Version gratuite</div><p>Ton espace d'apprentissage<br>personnel.</p></div>
+    </aside>
+    <main class="main">
+      <header class="topbar">
+        <button class="mobile-menu" id="menuBtn" aria-label="Ouvrir le menu">☰</button>
+        <div><span class="eyebrow">TON ESPACE D'APPRENTISSAGE</span><h1 id="pageTitle">Bonjour ! 👋</h1></div>
+        <button class="avatar" title="Profil">GS</button>
+      </header>
+      <section id="view-home" class="view active-view">
+        <div class="hero">
+          <div><span class="hero-tag">✦ TON COACH D'ÉTUDES</span><h2>Apprends mieux.<br><em>Progresse chaque jour.</em></h2><p>Centralise tes cours et prépare tes révisions dans un seul espace.</p><button class="primary-btn" data-go="courses">＋ Ajouter un cours</button></div>
+          <div class="hero-art"><div class="orb">✦</div><div class="floating-card card-a">📘 <span>Mes cours</span></div><div class="floating-card card-b">✓ <span>Révisions</span></div><div class="floating-card card-c">✧ <span>Assistant IA</span></div></div>
+        </div>
+        <div class="section-heading"><div><span class="eyebrow">VUE D'ENSEMBLE</span><h2>Ton activité</h2></div></div>
+        <div class="stats">
+          <article class="stat-card"><span class="stat-icon blue">▤</span><div><small>Mes cours</small><strong id="courseCount">0</strong><small>documents ajoutés</small></div></article>
+          <article class="stat-card"><span class="stat-icon violet">✧</span><div><small>Résumés créés</small><strong>0</strong><small>à venir</small></div></article>
+          <article class="stat-card"><span class="stat-icon green">☷</span><div><small>Quiz effectués</small><strong>0</strong><small>à venir</small></div></article>
+        </div>
+        <div class="section-heading"><div><span class="eyebrow">POUR BIEN COMMENCER</span><h2>Que souhaites-tu faire ?</h2></div></div>
+        <div class="action-grid">
+          <button class="action-card" data-go="courses"><span class="action-icon blue">＋</span><b>Importer un cours</b><small>Ajoute un PDF ou un document</small><span class="arrow">↗</span></button>
+          <button class="action-card" data-go="summary"><span class="action-icon violet">✧</span><b>Créer un résumé</b><small>Prépare une fiche de révision</small><span class="arrow">↗</span></button>
+          <button class="action-card" data-go="quiz"><span class="action-icon green">☷</span><b>M'entraîner</b><small>Teste tes connaissances</small><span class="arrow">↗</span></button>
+          <button class="action-card" data-go="assistant"><span class="action-icon orange">◉</span><b>Poser une question</b><small>Ouvre ton assistant d'étude</small><span class="arrow">↗</span></button>
+        </div>
+        <p class="notice">Cette première version est une base fonctionnelle. Les outils IA seront connectés dans une prochaine étape.</p>
+      </section>
+      <section id="view-courses" class="view">
+        <div class="page-intro"><span class="eyebrow">BIBLIOTHÈQUE PERSONNELLE</span><h2>Mes cours</h2><p>Ajoute tes documents pour les retrouver facilement.</p></div>
+        <label class="upload-box"><input type="file" id="fileInput" accept=".pdf,.doc,.docx,.ppt,.pptx,.txt,.jpg,.jpeg,.png" multiple><span class="upload-symbol">↑</span><b>Importer un document</b><small>PDF, Word, PowerPoint, texte ou image</small><span class="primary-btn">Choisir des fichiers</span></label>
+        <div class="section-heading"><h2>Documents ajoutés</h2><span class="muted" id="fileCount">0 document</span></div>
+        <div id="fileList" class="file-list"><div class="empty-state">📚<b>Ta bibliothèque est vide</b><span>Les documents que tu ajoutes apparaîtront ici.</span></div></div>
+      </section>
+      <section id="view-summary" class="view">
+        <div class="page-intro"><span class="eyebrow">RÉVISION INTELLIGENTE</span><h2>Résumés IA</h2><p>Prépare des fiches claires à partir de tes cours.</p></div>
+        <div class="coming-card"><span class="big-icon">✧</span><h3>Le générateur de résumés arrive bientôt</h3><p>La prochaine étape permettra d'extraire le texte de tes documents et de produire des résumés structurés avec un moteur IA gratuit selon ses limites.</p><button class="secondary-btn" data-go="courses">Commencer par importer un cours</button></div>
+      </section>
+      <section id="view-quiz" class="view">
+        <div class="page-intro"><span class="eyebrow">ENTRAÎNEMENT</span><h2>Quiz & examens</h2><p>Vérifie ce que tu as compris et progresse à ton rythme.</p></div>
+        <div class="coming-card"><span class="big-icon">☷</span><h3>Ton espace d'entraînement</h3><p>Les QCM, corrections détaillées et examens chronométrés seront ajoutés après la bibliothèque de cours.</p><button class="secondary-btn" data-go="courses">Voir mes cours</button></div>
+      </section>
+      <section id="view-cards" class="view">
+        <div class="page-intro"><span class="eyebrow">MÉMORISATION</span><h2>Flashcards</h2><p>Apprends les notions importantes avec des cartes recto-verso.</p></div>
+        <div class="coming-card"><span class="big-icon">▧</span><h3>Les cartes de mémorisation arrivent bientôt</h3><p>Tu pourras créer tes propres cartes ou les générer à partir de tes cours.</p></div>
+      </section>
+      <section id="view-assistant" class="view">
+        <div class="page-intro"><span class="eyebrow">TON AIDE AUX ÉTUDES</span><h2>Assistant IA</h2><p>Un espace pour poser tes questions sur tes leçons.</p></div>
+        <div class="coming-card"><span class="big-icon">◉</span><h3>Assistant en préparation</h3><p>La connexion à un service d'IA sera ajoutée dans une prochaine étape. Nous privilégierons une option gratuite et protégerons tes clés API.</p></div>
+      </section>
+      <footer>© 2026 GEMINIS STUDY AI <span>Conçu pour apprendre autrement.</span></footer>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
